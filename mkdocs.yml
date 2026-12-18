@@ -1,0 +1,55 @@
+site_name: Arkivum Data Quality Assessment Service
+site_description: Documentation for the Arkivum EOSC EDEN File Data Quality service.
+site_url: https://eosc-eden.github.io/arkivum-dqa/
+repo_url: https://github.com/EOSC-EDEN/arkivum-dqa
+docs_dir: docs
+exclude_docs: |
+  casts/
+  requirements.txt
+  Dockerfile
+
+plugins:
+  - search
+
+theme:
+  name: material
+  features:
+    - navigation.sections
+    - navigation.top
+    - content.code.copy
+
+markdown_extensions:
+  - admonition
+  - tables
+  - footnotes
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+
+validation:
+  nav:
+    omitted_files: warn
+  links:
+    not_found: warn
+    anchors: warn
+
+nav:
+  - Home: index.md
+  - Tutorials:
+      - First assessment with curl: tutorials/first-request-curl.md
+      - First assessment in the web UI: tutorials/first-request-web-ui.md
+  - How-to guides:
+      - Assess a dataset or archive: how-to/assess-dataset.md
+  - Reference:
+      - REST API: reference/rest-api.md
+      - Configuration: reference/configuration.md
+      - Result format and statuses: reference/result-container.md
+  - Explanation:
+      - Architecture: explanation/architecture.md
+      - Scope and limitations: explanation/limitations.md
+  - Specification: specification.md
