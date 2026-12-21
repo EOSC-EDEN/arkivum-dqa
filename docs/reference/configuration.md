@@ -26,6 +26,6 @@ For access, see the [shared Wrapper documentation](https://github.com/EOSC-EDEN/
 
 ## Deployment
 
-Engine versions, ingest limits, storage, credentials, scheduling and service configuration are managed by the Arkivum deployment operator. The documentation repository is not a standalone Docker Compose distribution of the Arkivum platform. User-facing engine/version information is available in the returned provenance where recorded.
+The Arkivum DQA is deployed and managed by Arkivum as part of the Arkivum cloud hosted SaaS solution.  
 
-The FFIS sidecar used in the tested integration has a per-file upload limit of 104,857,600 bytes (100 MiB). This is an identification limit, not necessarily the DQA upload or dataset limit. Availability and limits may vary by deployment; refer to the operator for applicable limits.
+The FFIS components of the DQA has a per-file upload limit of 104,857,600 bytes (100 MiB). This is an identification limit, not necessarily the DQA upload or dataset limit. Availability and limits may vary by deployment; please contact Arkivum for applicable limits.
