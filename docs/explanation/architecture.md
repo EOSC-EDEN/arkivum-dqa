@@ -1,6 +1,6 @@
 # Architecture
 
-DQA is an asynchronous composition of operations in the Arkivum EDEN Wrapper. The Wrapper receives a request referring to staged source content, coordinates processing in Arkivum, collects the persisted outputs and publishes a per-file report.
+DQA is an asynchronous composition of operations performed by the Arkivum EDEN Wrapper. The Wrapper receives a request for data quality analysis. The request references staged source files that the user has uploaded.  The wrapper coordinates processing in Arkivum, collects the persisted outputs and publishes a per-file report.
 
 ```mermaid
 sequenceDiagram
@@ -20,14 +20,14 @@ sequenceDiagram
 
 ## Why combine the results?
 
-The technical assessment is easier to consume when file properties, checksums, security scan results and format identifications are associated with the same file. The checks remain separate evidence; a checksum does not identify a format or prove that a file is malware-free.
+The technical assessment of a file combines file properties, checksums, virus scan results and file format identifications for that file. 
 
 ## File format identification
 
-Arkivum persists identification candidates and available match evidence on the file entity. DQA reads this metadata and uses the same file-format report mapping as the standalone FFIS service. The standalone service is therefore complementary to DQA, not a replacement for the file-format portion of a DQA report.
+Arkivum persists file format identification for files processed by the system. The DQA reads this metadata and uses the same file-format report mapping as the EOSC EDEN reference implementation of the FFIS service.
 
-Siegfried Deluxe provides multiple signature libraries, Magika provides probabilistic identification, and Libmagic provides magic-based format information. Arkivum's existing native Tika detection can add content type information, including delimiter-sensitive detection. The report retains separate sources rather than making unsupported claims of agreement.
+Siegfried Deluxe provides multiple signature libraries, Magika provides probabilistic identification, and Libmagic provides magic-based format information. Arkivum's existing native Tika detection can add content type information, including delimiter-sensitive detection. 
 
 ## Asynchronous report generation
 
-Jobs can involve datasets with many files. The Wrapper separates job submission from result retrieval so clients do not have to hold a single HTTP request open for the duration of processing. The report can be retrieved after collection and can be downloaded as a result artifact.
+The Arkivum DQA support datasets with many files. The Wrapper separates job submission from result retrieval so clients do not have to hold a single HTTP request open for the duration of processing. The report can be retrieved at a later date and can be downloaded as JSON.
