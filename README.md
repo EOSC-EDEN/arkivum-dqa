@@ -11,8 +11,14 @@ preservation decisions.
 
 ## Documentation
 
-- [Full service documentation](https://eosc-eden.github.io/arkivum-dqa/)
+A more comprehensive variant of this documentation can be found below:
+
+- [Full service documentation](https://eosc-eden.github.io/arkivum-ffis/)
+
+You may register for the Arkivum EDEN Wrapper via the following:
 - [Arkivum EDEN Wrapper and service registration](https://github.com/EOSC-EDEN/wp2-arkivum-eden-wrapper)
+
+More on this below.
 
 ## Capabilities
 
