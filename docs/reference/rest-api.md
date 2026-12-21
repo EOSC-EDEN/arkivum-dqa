@@ -1,6 +1,6 @@
 # REST API
 
-DQA uses the shared Arkivum EDEN Wrapper REST API. The base URL and credentials come from the [Wrapper access process](../index.md#getting-access). Examples use HTTPS and bearer authentication.
+The Arkivum Data Quality Assessment (DQA) service is implemented by the Arkivum EDEN Wrapper and is available through a REST API. The base URL and credentials are provided when a user requests access to the DQA from Arkivum as described here: [Wrapper access process](../index.md#getting-access).  The REST API uses HTTPS and bearer authentication.
 
 ## Endpoints
 
